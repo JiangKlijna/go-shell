@@ -1,0 +1,5 @@
+# Store and check out text with LF everywhere, whatever the platform's
+# native convention, so Go sources, scripts and docs are byte-identical
+# on Windows, Linux and macOS. Binary files (.ico, .syso) are detected
+# automatically and left alone.
+* text=auto eol=lf

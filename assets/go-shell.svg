@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- go-shell: the Go gopher on an Xshell-style terminal tile.
+       Deep blue rounded square and a white ">_" prompt as in the Xshell logo,
+       with the light blue gopher as the main subject.
+       ry is spelled out on every rect: tools/mkicon's rasterizer needs it. -->
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f5aa6"/>
+      <stop offset="1" stop-color="#0a2148"/>
+    </linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#97e8f3"/>
+      <stop offset="1" stop-color="#5bc7db"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Xshell-style tile -->
+  <rect x="0" y="0" width="256" height="256" rx="58" ry="58" fill="url(#tile)"/>
+
+  <!-- gopher -->
+  <circle cx="112" cy="48" r="22" fill="#5bc7db"/>
+  <circle cx="200" cy="48" r="22" fill="#5bc7db"/>
+  <circle cx="112" cy="48" r="10" fill="#3b9db5"/>
+  <circle cx="200" cy="48" r="10" fill="#3b9db5"/>
+  <ellipse cx="156" cy="130" rx="80" ry="86" fill="url(#fur)"/>
+  <ellipse cx="156" cy="184" rx="42" ry="28" fill="#c3f3f9"/>
+  <circle cx="130" cy="102" r="24" fill="#ffffff"/>
+  <circle cx="182" cy="102" r="24" fill="#ffffff"/>
+  <circle cx="134" cy="107" r="9" fill="#1f1f1f"/>
+  <circle cx="178" cy="107" r="9" fill="#1f1f1f"/>
+  <ellipse cx="156" cy="131" rx="12" ry="9" fill="#5b3b2b"/>
+  <rect x="146" y="140" width="10" height="21" rx="3" ry="3" fill="#ffffff"/>
+  <rect x="158" y="140" width="10" height="21" rx="3" ry="3" fill="#ffffff"/>
+  <circle cx="76" cy="150" r="14" fill="#7ddcea"/>
+  <circle cx="236" cy="150" r="14" fill="#7ddcea"/>
+  <rect x="110" y="200" width="42" height="19" rx="9" ry="9" fill="#7ddcea"/>
+  <rect x="160" y="200" width="42" height="19" rx="9" ry="9" fill="#7ddcea"/>
+
+  <!-- Xshell-style prompt and cursor -->
+  <path d="M26 176 L48 192 L26 208" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="55" y="203" width="24" height="10" rx="5" ry="5" fill="#ffffff"/>
+</svg>
